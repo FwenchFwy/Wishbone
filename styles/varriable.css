@@ -1,0 +1,16 @@
+:root {
+    /* Text */
+    --color-text-primary: #1B1A1A;
+    --color-text-secondary: #645C55;
+
+    /* Backgrounds */
+    --color-background: #F7F7F7;
+    --color-background-secondary: #ECE7E4;
+
+    /* UI */
+    --color-primary: #403E3B;
+    --color-border: #CEC4BC;
+
+    /* Utility */
+    --color-white: #FFFFFF;
+}

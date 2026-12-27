@@ -1,0 +1,22 @@
+.reading {
+    width: 100%;
+    height: 100vh;
+    background: url(/images/IMAGE-2.jpg)center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    padding: 0 100px;
+}
+.reading__text {
+    width: 25%;
+}
+
+.reeding__subtitle {
+    color: var(--color-primary);
+}
+
+.reading__title {
+    color: var(--color-text-secondary);
+
+}

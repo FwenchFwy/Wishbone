@@ -1,0 +1,21 @@
+.swirling {
+    width: 100%;
+    height: 100vh;
+    background: url(/images/IMAGE-4.jpg)center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 100px;
+}
+.swirling__text {
+    width: 25%;
+}
+
+.swirling__subtitle {
+    color: var(--color-primary);
+}
+
+.swirling__title {
+    color: var(--color-text-secondary);
+
+}
